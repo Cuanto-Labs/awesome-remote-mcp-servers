@@ -2287,6 +2287,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Asiento Uno](https://asientouno.com/mcp) `https://mcp.asientouno.com/mcp`
   [![Asiento Uno MCP connector](https://glama.ai/mcp/connectors/com.asientouno.mcp/asiento-uno-registro-mercantil-de-espana/badges/score.svg)](https://glama.ai/mcp/connectors/com.asientouno.mcp/asiento-uno-registro-mercantil-de-espana)
   🔓 - Spanish company registry (BORME) with grants and procurement per company, linked to sources. Data tools need a free key.
+- [Assured Books](https://assuredbooks.com) `https://app.assuredbooks.com/api/mcp`
+  [![Assured Books MCP connector](https://glama.ai/mcp/connectors/com.assuredbooks/assured-books/badges/score.svg)](https://glama.ai/mcp/connectors/com.assuredbooks/assured-books)
+  🔐 - Small-business accounting: P&L, cash, receivables, bank rows; create invoices and bills with approval.
 - [AStockEvent](https://astockevent.com/) `https://astockevent.com/mcp/`
   [![AStockEvent MCP connector](https://glama.ai/mcp/connectors/com.astockevent/astockevent/badges/score.svg)](https://glama.ai/mcp/connectors/com.astockevent/astockevent)
   🔓 - Source-linked Chinese A-share filings, penalties, share reductions, regulatory letters and stock halts.
